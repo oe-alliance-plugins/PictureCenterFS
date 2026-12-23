@@ -1,5 +1,5 @@
-<screen name="Show_Exif" position="center,center" size="1920,1080" title="PictureCenterFS" flags="wfNoBorder">
-	<ePixmap position="40,40" zPosition="-10" size="1860,1020" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/bg.png" transparent="0" alphatest="on"/>
+<screen name="Show_Exif" resolution="1920,1080" position="0,0" size="1920,1080" title="PictureCenterFS" flags="wfNoBorder">
+	<ePixmap position="40,40" zPosition="-10" size="1860,1020" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/bg.png" transparent="0" alphatest="on" scale="1" />
 	<widget source="Title" render="Label" position="1390,80" size="440,200" font="Regular;32" halign="center" foregroundColor="#FFFFFF" backgroundColor="#5d5a3a" transparent="1" />
 	<eLabel position="1365,80"  size="4,855" backgroundColor="#5d5a3a"/>
 	<eLabel position="80,950"  size="1755,4" backgroundColor="#5d5a3a"/>
@@ -9,9 +9,9 @@
 	<widget source="menu" render="Listbox" position="70,80" size="1280,850" scrollbarMode="showOnDemand" selectionDisabled="1" transparent="1" >
 		<convert type="TemplatedMultiContent">
 			{"template":
-			 	[
-				MultiContentEntryText(pos = (25, 15), size = (370, 30), flags = RT_HALIGN_LEFT, color= 0xffb340, text = 0),
-				MultiContentEntryText(pos = (360, 5), size = (970, 30), flags = RT_HALIGN_LEFT, text = 1)
+			[
+				MultiContentEntryText(pos = (25, 5), size = (325, 30), flags = RT_HALIGN_LEFT, color= 0xffb340, text = 0),
+				MultiContentEntryText(pos = (360, 5), size = (920, 30), flags = RT_HALIGN_LEFT, text = 1)
 				], "fonts": [gFont("Regular", 26)], "itemHeight": 40
 			}
 		</convert>

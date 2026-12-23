@@ -1,6 +1,6 @@
 <!-- status-pixmaps: "txt_pin.png","pic.png","up.png","pin.png","ordner.png","err_pin.png","mov.png" -->
-<screen name="PictureCenterFS7" position="center,center" size="1860,1020" title="PictureCenterFS" flags="wfNoBorder">
-	<widget name="bgr2" position="0,0" zPosition="0" size="1860,1020" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/bg.png" transparent="0" alphatest="on"/>
+<screen name="PictureCenterFS7" resolution="1920,1080" position="center,center" size="1860,1020" title="PictureCenterFS" flags="wfNoBorder">
+	<widget name="bgr2" position="0,0" zPosition="-5" size="1860,1020" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/bg.png" transparent="0" alphatest="on" scale="1" />
 	<widget source="Title" render="Label" position="1390,35" size="440,80" zPosition="2" font="Regular;32" halign="center" foregroundColor="#FFFFFF" backgroundColor="#5d5a3a" transparent="1" />
 	<eLabel position="1365,40"  size="4,875" backgroundColor="#5d5a3a"/>
 	<eLabel position="40,930"  size="1795,4" backgroundColor="#5d5a3a"/>
@@ -22,14 +22,14 @@
 	<widget name="key_yellow" position="1450,830" zPosition="1" size="380,45" font="Regular;22" foregroundColor="#FFFFFF" backgroundColor="#000000" transparent="1" />
 	<widget name="key_blue" position="1450,875" zPosition="1" size="380,45" font="Regular;22" foregroundColor="#FFFFFF" backgroundColor="#000000" transparent="1" />
 	<widget name="key_ok" position="115,953" zPosition="1" size="300,30" font="Regular;22" foregroundColor="#FFFFFF" backgroundColor="#000000" transparent="1" noWrap="1"/>
-	<widget name="button_ok" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/keyFHD_ok.png" position="50,950" size="50,40" zPosition="1" alphatest="blend" />
+	<widget name="button_ok" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/keyFHD_ok.png" position="50,950" size="50,40" zPosition="1" alphatest="blend" scale="1" />
 	<widget name="thumb" position="1400,125" zPosition="2" size="420,420" alphatest="blend" />
-	<widget name="button_help" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/keyFHD_help.png" position="1720,950" size="50,40" zPosition="1" alphatest="blend" />
-	<widget name="button_menu" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/keyFHD_menu.png" position="1660,950" size="50,40" zPosition="1" alphatest="blend" />
-	<widget name="button_epg" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/keyFHD_epg.png" position="1780,950" size="50,40" zPosition="1" alphatest="blend" />
+	<widget name="button_help" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/keyFHD_help.png" position="1720,950" size="50,40" zPosition="1" alphatest="blend" scale="1" />
+	<widget name="button_menu" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/keyFHD_menu.png" position="1660,950" size="50,40" zPosition="1" alphatest="blend" scale="1" />
+	<widget name="button_epg" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/keyFHD_epg.png" position="1780,950" size="50,40" zPosition="1" alphatest="blend" scale="1" />
 	<widget name="key_0" position="475,953" zPosition="1" size="270,30" font="Regular;22" foregroundColor="#FFFFFF" backgroundColor="#000000" transparent="1" />
-	<widget name="button_0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/keyFHD_0.png" position="410,950" size="50,40" zPosition="1" alphatest="blend" />
+	<widget name="button_0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/fHD/pictures/keyFHD_0.png" position="410,950" size="50,40" zPosition="1" alphatest="blend" scale="1" />
 	<widget name="Bez_sort" position="1400,660" size="160,40" font="Regular;22" foregroundColor="#FFFFFF" backgroundColor="#000000" transparent="1" />
-	<widget name="key_sort" position="1565,660" size="430,40" font="Regular;22" foregroundColor="#8b795e" backgroundColor="#000000" transparent="1" />
-	<widget name="dats" position="1400,610" size="590,40" font="Regular;22" foregroundColor="#FFFFFF" backgroundColor="#000000" transparent="1" />
+	<widget name="key_sort" position="1400,697" size="430,36" font="Regular;22" foregroundColor="#8b795e" backgroundColor="#000000" transparent="1" />
+	<widget name="dats" position="1400,610" size="430,40" font="Regular;22" foregroundColor="#FFFFFF" backgroundColor="#000000" transparent="1" />
 </screen>
