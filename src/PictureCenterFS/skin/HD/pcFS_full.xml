@@ -1,18 +1,18 @@
 <!--for: PictureCenterFS Full+Diashow
 		status-pics:["pcfs_play.png","pcfs_random.png","pcfs_pause.png","b_pcfs_play.png","b_pcfs_random.png","b_pcfs_pause.png"]
 -->
-<screen name="Pic_Full_View3" position="0,0" size="1280,720" flags="wfNoBorder" backgroundColor="transparent">
-	<widget name="bgr2" position="0,0" size="1280,720" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/bgr.png" transparent="1" alphatest="on"/>
+<screen name="Pic_Full_View3" resolution="1280,720" position="0,0" size="1280,720" flags="wfNoBorder" backgroundColor="transparent">
+	<widget name="bgr2" position="0,0" size="1280,720" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/bgr.png" transparent="1" alphatest="on" scale="1" />
 	<widget name="pic" backgroundColor="transparent" position="0,40" size="1280,670" zPosition="1" alphatest="on" />
 	<widget name="pic2" backgroundColor="#000000" position="0,40" size="1280,670" zPosition="1" alphatest="on" />
-	<widget name="backline" position="0,20" size="1280,25" zPosition="2" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/bgr.png" transparent="0" alphatest="off"/>
-	<widget name="play_icon" position="35,20" size="25,25" zPosition="3" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/pcfs_play.png"  alphatest="on" />
+	<widget name="backline" position="0,10" size="1280,35" zPosition="2" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/bgr.png" transparent="0" alphatest="off" scale="1" />
+	<widget name="play_icon" position="35,20" size="25,25" zPosition="3" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/pcfs_play.png"  alphatest="on" scale="1" />
 	<widget name="playline" position="440,700" size="400,20" zPosition="2" pointer="skin_default/position_pointer.png:540,0" transparent="1" foregroundColor="#20224f">
 		<convert type="ServicePosition">Gauge</convert>
 	</widget>
-	<widget name="klo" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/k_l_o.png"  position="200,200"  size="40,40"  zPosition="4" alphatest="on"  />
-	<widget name="klu" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/k_l_u.png"  position="200,400"  size="40,40"  zPosition="4" alphatest="on" />
-	<widget name="kro" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/k_r_o.png"  position="400,200"  size="40,40"  zPosition="4" alphatest="on" />
-	<widget name="kru" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/k_r_u.png"  position="400,400"  size="40,40"  zPosition="4" alphatest="on" />
+	<widget name="klo" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/k_l_o.png"  position="200,200"  size="40,40"  zPosition="4" alphatest="on" scale="1" />
+	<widget name="klu" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/k_l_u.png"  position="200,400"  size="40,40"  zPosition="4" alphatest="on" scale="1" />
+	<widget name="kro" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/k_r_o.png"  position="400,200"  size="40,40"  zPosition="4" alphatest="on" scale="1" />
+	<widget name="kru" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/pictures/k_r_u.png"  position="400,400"  size="40,40"  zPosition="4" alphatest="on" scale="1" />
 	<widget name="txt_zeile" position="100,10" size="1000,35" zPosition="4" halign="left" valign="center" font="Regular;22" foregroundColor="#000000" transparent="1" noWrap="1"/>
 </screen>

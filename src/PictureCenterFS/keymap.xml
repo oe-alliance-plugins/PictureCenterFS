@@ -5,13 +5,11 @@
 		<key id="KEY_LEFT" mapto="left" flags="mr" />
 		<key id="KEY_RIGHT" mapto="right" flags="mr" />
 
-
 		<key id="KEY_YELLOW" mapto="yellow_long" flags="l" />
 		<key id="KEY_RED" mapto="red" flags="m" />
 		<key id="KEY_GREEN" mapto="green" flags="m" />
 		<key id="KEY_YELLOW" mapto="yellow" flags="b" />
 		<key id="KEY_BLUE" mapto="blue" flags="m" />
-
 
 		<key id="KEY_1" mapto="1" flags="m" />
 		<key id="KEY_2" mapto="2" flags="m" />
@@ -40,13 +38,13 @@
 		<key id="KEY_EXIT" mapto="cancel" flags="m" />
 		<key id="KEY_INFO" mapto="info" flags="m" />
 		<key id="KEY_HELP" mapto="contextMenu" flags="m" />
-        <key id="KEY_TEXT" mapto="text" flags="m" />
-        <key id="KEY_RECORD" mapto="record" flags="m" />
+		<key id="KEY_TEXT" mapto="text" flags="m" />
+		<key id="KEY_RECORD" mapto="record" flags="m" />
 		<key id="KEY_REWIND" mapto="rewind" flags="b" />
 		<key id="KEY_FASTFORWARD" mapto="fastfor" flags="b" />
 		<key id="KEY_PREVIOUSSONG" mapto="rewind" flags="b" />
 		<key id="KEY_NEXTSONG" mapto="fastfor" flags="b" />
-        <key id="KEY_PREVIOUS" mapto="Back" flags="mr" />
+		<key id="KEY_PREVIOUS" mapto="Back" flags="mr" />
 		<key id="KEY_NEXT" mapto="For" flags="mr" />
 		<key id="KEY_BACK" mapto="Back" flags="mr" />
 		<key id="KEY_FORWARD" mapto="For" flags="mr" />
@@ -54,6 +52,5 @@
 		<key id="KEY_ENTER" mapto="ok" flags="m" />
 		<key id="KEY_ESC" mapto="cancel" flags="m" />
 		<key id="KEY_SPACE" mapto="menu" flags="m" />
-
 	</map>
 </keymap>

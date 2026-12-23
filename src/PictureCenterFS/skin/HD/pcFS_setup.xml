@@ -2,13 +2,14 @@
 PictureCenterFS7_Edit
 PictureCenterFS7_Setup
 -->
-<screen name="PictureCenterFS7_Setup2" position="center,center" size="1220,660" title="PictureCenterFS" flags="wfNoBorder" >
-	<widget name="bgr2" position="0,0" zPosition="0" size="1220,660" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/HD/pictures/bg.png" transparent="0" alphatest="on"/>
+<screen name="PictureCenterFS7_Setup2" resolution="1280,720" position="center,center" size="1220,660" title="PictureCenterFS" flags="wfNoBorder" >
+	<widget name="bgr2" position="0,0" zPosition="-5" size="1220,660" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/PictureCenterFS/skin/HD/pictures/bg.png" transparent="0" alphatest="on" scale="1" />
 	<eLabel position="875,30"  size="3,545" backgroundColor="#5d5a3a"/>
 	<eLabel position="20,580"  size="1150,3" backgroundColor="#5d5a3a"/>
 	<widget source="Title" render="Label" position="885,40" size="275,150" font="Regular;24" zPosition="2" halign="center" foregroundColor="#FFFFFF" backgroundColor="#5d5a3a" transparent="1" />
 	<widget name="balken" position="0,585" zPosition="1" size="1220,70" font="Regular;20" halign="center" valign="top" foregroundColor="#5d5a3a" backgroundColor="#000000" transparent="1" />
 	<widget name="config" position="20,30" size="820,550" zPosition="0" font="Regular;20" itemHeight="24" scrollbarMode="showOnDemand" scrollbarWidth="6" backgroundColor="#000e0e09" foregroundColorSelected="#040600" backgroundColorSelected="#8B8682" transparent="0" />
+	<widget name="HelpWindow" position="40,615" size="1,1" transparent="1" />
 	<widget name="pic_red" pixmap="skin_default/buttons/key_red.png" position="885,455" size="40,25" backgroundColor="#000000" alphatest="blend" />
 	<widget name="pic_green" pixmap="skin_default/buttons/key_green.png" position="885,485" size="40,25" backgroundColor="#000000" alphatest="blend" />
 	<widget name="pic_yellow" pixmap="skin_default/buttons/key_yellow.png" position="885,515" size="40,25" backgroundColor="#000000" alphatest="blend" />

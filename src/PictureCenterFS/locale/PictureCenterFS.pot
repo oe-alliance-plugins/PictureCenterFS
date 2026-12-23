@@ -1,1071 +1,802 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR ORGANIZATION
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PictureCenterFS package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-06-29 11:08+0200\n"
+"Project-Id-Version: PictureCenterFS\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 08:52+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Mr.Servo <mrservo via GitHub.com>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: pygettext.py 1.5\n"
 
-#: ..\files.py:53
-msgid "Copy selected/displayed file"
+msgid " >> select and press OK to edit >>"
 msgstr ""
 
-#: ..\files.py:55
-msgid "save changes in the original image"
-msgstr ""
-
-#: ..\files.py:56
-msgid "Options for edited image"
-msgstr ""
-
-#: ..\files.py:58
-msgid "Move selected/displayed file"
-msgstr ""
-
-#: ..\files.py:59
-msgid "Delete selected/displayed file"
-msgstr ""
-
-#: ..\files.py:69
-msgid "Options for selected/displayed file"
-msgstr ""
-
-#: ..\files.py:122 ..\files.py:173
-msgid "selceted File is:"
-msgstr ""
-
-#: ..\files.py:123
-msgid "Do you really overwrite this file?"
-msgstr ""
-
-#: ..\files.py:129
-msgid "file successfully saved"
-msgstr ""
-
-#: ..\files.py:139
-msgid "Edit file-save-name:"
-msgstr ""
-
-#: ..\files.py:147 ..\files.py:170
-msgid "Please select target path..."
-msgstr ""
-
-#: ..\files.py:156 ..\plugin.py:821
-msgid "file exist on this path, overwrite?"
-msgstr ""
-
-#: ..\files.py:164
-msgid "file successfully copied at"
-msgstr ""
-
-#: ..\files.py:174
-msgid "Do you really want to delete this file?"
-msgstr ""
-
-#: ..\files.py:181
-msgid "file is deleted"
-msgstr ""
-
-#: ..\files.py:194
-msgid "file successfully moved"
-msgstr ""
-
-#: ..\files.py:227
-msgid "Please select the backup path..."
-msgstr ""
-
-#: ..\files.py:235
-msgid "Overwrite existing Backup?"
-msgstr ""
-
-#: ..\files.py:239 ..\files.py:242
-msgid "Backup failed"
-msgstr ""
-
-#: ..\files.py:240
-msgid "Directory %s nonexistent."
-msgstr ""
-
-#: ..\files.py:262
-msgid "Backup Settings..."
-msgstr ""
-
-#: ..\files.py:264
-msgid "backup failed"
-msgstr ""
-
-#: ..\files.py:269
-msgid "Please select the restore path..."
-msgstr ""
-
-#: ..\files.py:275
-msgid "Overwrite existing Files?"
-msgstr ""
-
-#: ..\files.py:278
-msgid "File %s nonexistent."
-msgstr ""
-
-#: ..\files.py:286
-msgid "Restore Settings..."
-msgstr ""
-
-#: ..\files.py:288
-msgid "restore failed"
-msgstr ""
-
-#: ..\plugin.py:98
-msgid "Menu & Extensionsmenu"
-msgstr ""
-
-#: ..\plugin.py:98
-msgid "Menu & Mainmenu"
-msgstr ""
-
-#: ..\plugin.py:98
-msgid "Menu, Mainmenu & Extensionsmenu"
-msgstr ""
-
-#: ..\plugin.py:98 ..\plugin.py:642
-msgid "Menu"
-msgstr ""
-
-#: ..\plugin.py:102
-msgid "from Plugin-Skin"
-msgstr ""
-
-#: ..\plugin.py:102
-msgid "from System-Skin"
-msgstr ""
-
-#: ..\plugin.py:102
-msgid "transparent"
-msgstr ""
-
-#: ..\plugin.py:102
-msgid "white"
-msgstr ""
-
-#: ..\plugin.py:102 ..\plugin.py:124 ..\plugin.py:125 ..\plugin.py:145
-msgid "black"
-msgstr ""
-
-#: ..\plugin.py:103
-msgid "gray"
-msgstr ""
-
-#: ..\plugin.py:103
-msgid "silver"
-msgstr ""
-
-#: ..\plugin.py:103
-msgid "slategray"
-msgstr ""
-
-#: ..\plugin.py:104
-msgid "aquamarine"
-msgstr ""
-
-#: ..\plugin.py:105
-msgid "gold"
-msgstr ""
-
-#: ..\plugin.py:105
-msgid "greenyellow"
-msgstr ""
-
-#: ..\plugin.py:105 ..\plugin.py:124 ..\plugin.py:125 ..\plugin.py:145
-msgid "yellow"
-msgstr ""
-
-#: ..\plugin.py:106
-msgid "darkorange"
-msgstr ""
-
-#: ..\plugin.py:106
-msgid "darkred"
-msgstr ""
-
-#: ..\plugin.py:106
-msgid "indianred"
-msgstr ""
-
-#: ..\plugin.py:106
-msgid "orange"
-msgstr ""
-
-#: ..\plugin.py:106
-msgid "orangered"
-msgstr ""
-
-#: ..\plugin.py:106
-msgid "tomato"
-msgstr ""
-
-#: ..\plugin.py:106 ..\plugin.py:124 ..\plugin.py:125 ..\plugin.py:145
-msgid "red"
-msgstr ""
-
-#: ..\plugin.py:107
-msgid "darkgreen"
-msgstr ""
-
-#: ..\plugin.py:107
-msgid "lawngreen"
-msgstr ""
-
-#: ..\plugin.py:107
-msgid "lightgreen"
-msgstr ""
-
-#: ..\plugin.py:107
-msgid "lime"
-msgstr ""
-
-#: ..\plugin.py:107 ..\plugin.py:124 ..\plugin.py:125 ..\plugin.py:145
-msgid "green"
-msgstr ""
-
-#: ..\plugin.py:108
-msgid "blueviolet"
-msgstr ""
-
-#: ..\plugin.py:108
-msgid "cadetblue"
-msgstr ""
-
-#: ..\plugin.py:108
-msgid "cornflowerblue"
-msgstr ""
-
-#: ..\plugin.py:108
-msgid "darkblue"
-msgstr ""
-
-#: ..\plugin.py:108
-msgid "indigo"
-msgstr ""
-
-#: ..\plugin.py:108
-msgid "lightblue"
-msgstr ""
-
-#: ..\plugin.py:108 ..\plugin.py:124 ..\plugin.py:125 ..\plugin.py:145
-msgid "blue"
-msgstr ""
-
-#: ..\plugin.py:109
-msgid "cyan"
-msgstr ""
-
-#: ..\plugin.py:109
-msgid "darkorchid"
-msgstr ""
-
-#: ..\plugin.py:109
-msgid "deeppink"
-msgstr ""
-
-#: ..\plugin.py:109
-msgid "magenta"
-msgstr ""
-
-#: ..\plugin.py:109
-msgid "violet"
-msgstr ""
-
-#: ..\plugin.py:110
-msgid "brown"
-msgstr ""
-
-#: ..\plugin.py:110
-msgid "moccasin"
-msgstr ""
-
-#: ..\plugin.py:110
-msgid "olive"
-msgstr ""
-
-#: ..\plugin.py:110
-msgid "rosybrown"
-msgstr ""
-
-#: ..\plugin.py:110
-msgid "sandybrown"
-msgstr ""
-
-#: ..\plugin.py:117
-msgid "Off"
-msgstr ""
-
-#: ..\plugin.py:117
-msgid "best"
-msgstr ""
-
-#: ..\plugin.py:117 ..\plugin.py:122
-msgid "speed"
-msgstr ""
-
-#: ..\plugin.py:121
-msgid "better"
-msgstr ""
-
-#: ..\plugin.py:121
-msgid "simple"
-msgstr ""
-
-#: ..\plugin.py:122
-msgid "quality"
-msgstr ""
-
-#: ..\plugin.py:126
-msgid "big"
-msgstr ""
-
-#: ..\plugin.py:126
-msgid "normal"
-msgstr ""
-
-#: ..\plugin.py:126 ..\plugin.py:145 ..\plugin.py:150
-msgid "from skin"
-msgstr ""
-
-#: ..\plugin.py:130 ..\plugin.py:1469
-msgid "Next Page"
-msgstr ""
-
-#: ..\plugin.py:130 ..\plugin.py:1470
-msgid "Preview Page"
-msgstr ""
-
-#: ..\plugin.py:136 ..\plugin.py:137
-msgid "Endless"
-msgstr ""
-
-#: ..\plugin.py:136 ..\plugin.py:137
-msgid "Stop"
-msgstr ""
-
-#: ..\plugin.py:136 ..\plugin.py:137 ..\plugin.py:1886
-msgid "Back to Startscreen"
-msgstr ""
-
-#: ..\plugin.py:147
-msgid "Diashow"
-msgstr ""
-
-#: ..\plugin.py:147 ..\plugin.py:229 ..\plugin.py:416 ..\plugin.py:432
-#: ..\plugin.py:455 ..\plugin.py:470 ..\plugin.py:1468
-msgid "Show Pictures"
-msgstr ""
-
-#: ..\plugin.py:147 ..\plugin.py:425 ..\plugin.py:448 ..\plugin.py:459
-msgid "Folder- and Filelist"
-msgstr ""
-
-#: ..\plugin.py:150
-msgid "from settings"
-msgstr ""
-
-#: ..\plugin.py:152
-msgid "Same resolution as skin"
-msgstr ""
-
-#: ..\plugin.py:158
-msgid "None"
-msgstr ""
-
-#: ..\plugin.py:158 ..\plugin.py:284
-msgid "Name"
-msgstr ""
-
-#: ..\plugin.py:158 ..\plugin.py:284
-msgid "Name reverse"
-msgstr ""
-
-#: ..\plugin.py:160 ..\plugin.py:286
-msgid "record date forward"
-msgstr ""
-
-#: ..\plugin.py:161 ..\plugin.py:287
-msgid "record date descending"
-msgstr ""
-
-#: ..\plugin.py:164
-msgid "Random"
-msgstr ""
-
-#: ..\plugin.py:223
-msgid "Close PictureCenterFS"
-msgstr ""
-
-#: ..\plugin.py:224
-msgid "Filelist or Filemenu"
-msgstr ""
-
-#: ..\plugin.py:225 ..\plugin.py:226 ..\plugin.py:227 ..\plugin.py:1465
-#: ..\plugin.py:1466 ..\plugin.py:1467 ..\plugin.py:1890
-msgid "Play Slideshow"
-msgstr ""
-
-#: ..\plugin.py:228 ..\plugin.py:420 ..\plugin.py:428 ..\plugin.py:451
-#: ..\plugin.py:466 ..\plugin.py:1476
-msgid "Thumbs"
-msgstr ""
-
-#: ..\plugin.py:231
-msgid "Show Menu"
-msgstr ""
-
-#: ..\plugin.py:232 ..\plugin.py:1464 ..\plugin.py:1900
-msgid "Show Exif-Data"
-msgstr ""
-
-#: ..\plugin.py:233 ..\plugin.py:434
-msgid "Make Bookmark"
-msgstr ""
-
-#: ..\plugin.py:234 ..\plugin.py:235
-msgid "other sort"
-msgstr ""
-
-#: ..\plugin.py:267
-msgid "sorted by"
-msgstr ""
-
-#: ..\plugin.py:281
-msgid ""
-"Modul PIL is not installed!\n"
-"Please install current version of python-imaging from feed\n"
-"or install PIL > 1.1.5"
-msgstr ""
-
-#: ..\plugin.py:288
-msgid "Sort"
-msgstr ""
-
-#: ..\plugin.py:346 ..\plugin.py:399
-msgid "select DIR"
-msgstr ""
-
-#: ..\plugin.py:352 ..\plugin.py:399 ..\plugin.py:631 ..\plugin.py:1152
-msgid "Default dir"
-msgstr ""
-
-#: ..\plugin.py:355
-msgid "Marked pictures"
-msgstr ""
-
-#: ..\plugin.py:414
-msgid "Show"
-msgstr ""
-
-#: ..\plugin.py:415
-msgid "FileMenu"
-msgstr ""
-
-#: ..\plugin.py:418 ..\plugin.py:430 ..\plugin.py:453 ..\plugin.py:468
-#: ..\plugin.py:1888
-msgid "Slideshow"
-msgstr ""
-
-#: ..\plugin.py:438 ..\plugin.py:440 ..\plugin.py:746 ..\plugin.py:1458
-msgid "back to Bookmarks"
-msgstr ""
-
-#: ..\plugin.py:442 ..\plugin.py:444 ..\plugin.py:749
-msgid "Parent Directory"
-msgstr ""
-
-#: ..\plugin.py:484
-msgid "refresh mounts"
-msgstr ""
-
-#: ..\plugin.py:603
-msgid ""
-"If a mapped drive is not ready to join, please to join/turn on.\n"
-"\n"
-"If the device is ready to please run via menu 'refresh mounts'."
-msgstr ""
-
-#: ..\plugin.py:618
-msgid "No Picture found on in this Dir"
-msgstr ""
-
-#: ..\plugin.py:621
-msgid "Please select path..."
-msgstr ""
-
-#: ..\plugin.py:628
-msgid "file-actions"
-msgstr ""
-
-#: ..\plugin.py:630
-msgid "Make Bookmark of selected dir"
-msgstr ""
-
-#: ..\plugin.py:633
-msgid "Edit / Delete Bookmark"
-msgstr ""
-
-#: ..\plugin.py:634 ..\plugin.py:1110
-msgid "Settings"
-msgstr ""
-
-#: ..\plugin.py:635 ..\plugin.py:962
-msgid "New Bookmark"
-msgstr ""
-
-#: ..\plugin.py:637 ..\plugin.py:651
-msgid "Options for picture lists"
-msgstr ""
-
-#: ..\plugin.py:638
-msgid "Refresh mounts"
-msgstr ""
-
-#: ..\plugin.py:639
-msgid "Backup ConfFS-Dir"
-msgstr ""
-
-#: ..\plugin.py:640
-msgid "Restore ConfFS-Dir"
-msgstr ""
-
-#: ..\plugin.py:641
-msgid "About"
-msgstr ""
-
-#: ..\plugin.py:647
-msgid "Empty temporary marked list"
-msgstr ""
-
-#: ..\plugin.py:648
-msgid "Save temporary marked list"
-msgstr ""
-
-#: ..\plugin.py:650
-msgid "Delete saved list"
-msgstr ""
-
-#: ..\plugin.py:717
-msgid "no valid directory"
-msgstr ""
-
-#: ..\plugin.py:805
-msgid "pictures in"
-msgstr ""
-
-#: ..\plugin.py:812
-msgid "Enter File-Name:"
-msgstr ""
-
-#: ..\plugin.py:834
-msgid "Delete picture list file"
-msgstr ""
-
-#: ..\plugin.py:839
-msgid "File"
-msgstr ""
-
-#: ..\plugin.py:839
-msgid "really delete?"
-msgstr ""
-
-#: ..\plugin.py:966
-msgid "Edit Bookmark"
-msgstr ""
-
-#: ..\plugin.py:984 ..\plugin.py:998
-msgid "Delete"
-msgstr ""
-
-#: ..\plugin.py:986 ..\plugin.py:996 ..\plugin.py:1115 ..\plugin.py:1128
-msgid "Save"
-msgstr ""
-
-#: ..\plugin.py:997
-msgid "edit selected"
-msgstr ""
-
-#: ..\plugin.py:999 ..\plugin.py:1320
-msgid "Close"
-msgstr ""
-
-#: ..\plugin.py:1003
-msgid " >> select and press OK for edit >>"
-msgstr ""
-
-#: ..\plugin.py:1006
-msgid "Bookmark-Name:"
-msgstr ""
-
-#: ..\plugin.py:1007
-msgid "Picture-Path:"
-msgstr ""
-
-#: ..\plugin.py:1008 ..\plugin.py:1153
-msgid "Read sub-dir's"
-msgstr ""
-
-#: ..\plugin.py:1009 ..\plugin.py:1148 ..\plugin.py:1173
-msgid "Picture Sorting:"
-msgstr ""
-
-#: ..\plugin.py:1010 ..\plugin.py:1183
-msgid "Show Infoline"
-msgstr ""
-
-#: ..\plugin.py:1011
-msgid "Ignore video:"
-msgstr ""
-
-#: ..\plugin.py:1020
-msgid "Enter Bookmark-Name:"
-msgstr ""
-
-#: ..\plugin.py:1027
-msgid "Please select the Bookmark path..."
-msgstr ""
-
-#: ..\plugin.py:1035
-msgid "Delete Bookmark really?"
-msgstr ""
-
-#: ..\plugin.py:1048
-msgid "Path failed"
-msgstr ""
-
-#: ..\plugin.py:1050
-msgid "No Picture in this dir"
-msgstr ""
-
-#: ..\plugin.py:1054
-msgid "No Name!"
-msgstr ""
-
-#: ..\plugin.py:1065
-msgid "Bookmark overwrite?"
-msgstr ""
-
-#: ..\plugin.py:1070
-msgid "Bookmark exist, overwrite?"
-msgstr ""
-
-#: ..\plugin.py:1111
-msgid "Screensaver"
-msgstr ""
-
-#: ..\plugin.py:1111 ..\plugin.py:1114 ..\plugin.py:1210 ..\plugin.py:1235
-msgid "Default for full screen and diashow"
-msgstr ""
-
-#: ..\plugin.py:1111 ..\plugin.py:1114 ..\plugin.py:1210 ..\plugin.py:1235
-msgid "Infoline"
-msgstr ""
-
-#: ..\plugin.py:1111 ..\plugin.py:1114 ..\plugin.py:1210 ..\plugin.py:1235
-msgid "Thumbnails"
-msgstr ""
-
-#: ..\plugin.py:1111 ..\plugin.py:1114 ..\plugin.py:1210 ..\plugin.py:1235
-msgid "main"
-msgstr ""
-
-#: ..\plugin.py:1113 ..\plugin.py:1129
-msgid "Cancel"
-msgstr ""
-
-#: ..\plugin.py:1114 ..\plugin.py:1210 ..\plugin.py:1212 ..\plugin.py:1218
-msgid "Select with left / right"
-msgstr ""
-
-#: ..\plugin.py:1114 ..\plugin.py:1210 ..\plugin.py:1214
-msgid "Press OK"
-msgstr ""
-
-#: ..\plugin.py:1130
-msgid "edit if possible"
-msgstr ""
-
-#: ..\plugin.py:1131
-msgid "Cancel and close"
-msgstr ""
-
-#: ..\plugin.py:1141
-msgid "Select Options area"
-msgstr ""
-
-#: ..\plugin.py:1142
-msgid "Show options for:"
-msgstr ""
-
-#: ..\plugin.py:1144
-msgid "(more settings in Bookmarks)"
-msgstr ""
-
-#: ..\plugin.py:1147
-msgid "Show in mainmenu"
-msgstr ""
-
-#: ..\plugin.py:1149
-msgid "Exclude if in name:"
-msgstr ""
-
-#: ..\plugin.py:1150
-msgid "Ch+ Button-Aktion"
-msgstr ""
-
-#: ..\plugin.py:1151
-msgid "default action for 'OK'"
-msgstr ""
-
-#: ..\plugin.py:1154
-msgid "Background"
-msgstr ""
-
-#: ..\plugin.py:1155
-msgid "Turn off GUI transparency"
-msgstr ""
-
-#: ..\plugin.py:1156
-msgid "Picture-list functions"
-msgstr ""
-
-#: ..\plugin.py:1157
-msgid "Activate Screensaver-Plugin"
-msgstr ""
-
-#: ..\plugin.py:1160
-msgid "Path for pictures"
-msgstr ""
-
-#: ..\plugin.py:1161
-msgid "Order"
-msgstr ""
-
-#: ..\plugin.py:1162
-msgid "Show from subdirs"
-msgstr ""
-
-#: ..\plugin.py:1165
-msgid "Show symbol for play and random"
-msgstr ""
-
-#: ..\plugin.py:1167
-msgid "Symbols auto hide (sek)"
-msgstr ""
-
-#: ..\plugin.py:1168
-msgid "Show Picture Name in Display:"
-msgstr ""
-
-#: ..\plugin.py:1169
-msgid "Sizes and positions"
-msgstr ""
-
-#: ..\plugin.py:1171
-msgid "Image distance to the edge"
-msgstr ""
-
-#: ..\plugin.py:1172
-msgid "Resloution"
-msgstr ""
-
-#: ..\plugin.py:1174
-msgid "What do at the end (not random)"
-msgstr ""
-
-#: ..\plugin.py:1175
-msgid "What do at the end (random play)"
-msgstr ""
-
-#: ..\plugin.py:1176
-msgid "Slideshow Interval (sec.)"
-msgstr ""
-
-#: ..\plugin.py:1177
-msgid "Slide-effekt"
-msgstr ""
-
-#: ..\plugin.py:1178
-msgid "Break load (sec.)"
-msgstr ""
-
-#: ..\plugin.py:1179
-msgid "Auto-Rotate"
-msgstr ""
-
-#: ..\plugin.py:1180
-msgid "Start sizing zoom"
-msgstr ""
-
-#: ..\plugin.py:1184
-msgid "Info Color"
-msgstr ""
-
-#: ..\plugin.py:1186
-msgid "Infoline distance left, top"
-msgstr ""
-
-#: ..\plugin.py:1187
-msgid "Infoline Backgroundcolor"
-msgstr ""
-
-#: ..\plugin.py:1188
-msgid "Size for Info"
-msgstr ""
-
-#: ..\plugin.py:1190
-msgid "Thumbnail in filelist"
-msgstr ""
-
-#: ..\plugin.py:1191
-msgid "Thumbnail delaying ms"
-msgstr ""
-
-#: ..\plugin.py:1192
-msgid "Cache Thumbnails"
-msgstr ""
-
-#: ..\plugin.py:1193
-msgid "Thumb size"
-msgstr ""
-
-#: ..\plugin.py:1194
-msgid "No. of pages jump"
-msgstr ""
-
-#: ..\plugin.py:1195
-msgid "Text size"
-msgstr ""
-
-#: ..\plugin.py:1196
-msgid "Text color"
-msgstr ""
-
-#: ..\plugin.py:1197
-msgid "Back color"
-msgstr ""
-
-#: ..\plugin.py:1198
-msgid "Scaling Mode"
-msgstr ""
-
-#: ..\plugin.py:1212
-msgid "color or transparent"
-msgstr ""
-
-#: ..\plugin.py:1216
-msgid ""
-"Files and dirs with the partial term in the name are not list and displayed\n"
-" separate several with comma (OK to edit)"
-msgstr ""
-
-#: ..\plugin.py:1218
-msgid "or change the entry"
-msgstr ""
-
-#: ..\plugin.py:1221
-msgid "Really close without saving settings?"
-msgstr ""
-
-#: ..\plugin.py:1231
-msgid "Please select the default dir..."
-msgstr ""
-
-#: ..\plugin.py:1233
-msgid "Please select dir..."
-msgstr ""
-
-#: ..\plugin.py:1237
-msgid "Do not show when in Name (separate with comma):"
-msgstr ""
-
-#: ..\plugin.py:1322
-msgid "scroll with right / left"
-msgstr ""
-
-#: ..\plugin.py:1331
-msgid "filename"
-msgstr ""
-
-#: ..\plugin.py:1333
-msgid "Name: "
-msgstr ""
-
-#: ..\plugin.py:1334
-msgid "Path: "
-msgstr ""
-
-#: ..\plugin.py:1372
-msgid "Info"
-msgstr ""
-
-#: ..\plugin.py:1452 ..\plugin.py:1877
-msgid "not activated"
-msgstr ""
-
-#: ..\plugin.py:1454 ..\plugin.py:1879
-msgid "Add to marked list"
-msgstr ""
-
-#: ..\plugin.py:1459
-msgid "Open selected picture"
-msgstr ""
-
-#: ..\plugin.py:1460
-msgid "left"
-msgstr ""
-
-#: ..\plugin.py:1461
-msgid "right"
-msgstr ""
-
-#: ..\plugin.py:1462
-msgid "Up"
-msgstr ""
-
-#: ..\plugin.py:1463
-msgid "Down"
-msgstr ""
-
-#: ..\plugin.py:1471
-msgid "First Page"
-msgstr ""
-
-#: ..\plugin.py:1472
-msgid "Last Page"
-msgstr ""
-
-#: ..\plugin.py:1473
 msgid " Pages back"
 msgstr ""
 
-#: ..\plugin.py:1474
-msgid " Pages for"
+msgid " Pages forward"
 msgstr ""
 
-#: ..\plugin.py:1889
-msgid "toggle Slideshow random/sorted"
+msgid "(more settings in Bookmarks)"
 msgstr ""
 
-#: ..\plugin.py:1891 ..\plugin.py:1892
-msgid "Pause / Resume Slideshow"
+msgid "/"
 msgstr ""
 
-#: ..\plugin.py:1893
-msgid "Stop Slideshow"
+msgid "About"
 msgstr ""
 
-#: ..\plugin.py:1894
-msgid "Show/Hide Text"
+msgid "Activate Screensaver-Plugin"
 msgstr ""
 
-#: ..\plugin.py:1895
-msgid "Prev. Picture or zoom range left"
+msgid "Add to marked list"
 msgstr ""
 
-#: ..\plugin.py:1896
-msgid "Next Picture or zoom range right"
+msgid "Author"
 msgstr ""
 
-#: ..\plugin.py:1897
-msgid "Zoom range Up"
+msgid "Auto-Rotate"
 msgstr ""
 
-#: ..\plugin.py:1898
-msgid "Zoom range Down"
+msgid "Back color"
 msgstr ""
 
-#: ..\plugin.py:1899
-msgid "Options for select Picture"
+msgid "Back to Startscreen"
 msgstr ""
 
-#: ..\plugin.py:1901
-msgid "Slide-time faster"
+msgid "Background"
 msgstr ""
 
-#: ..\plugin.py:1902
-msgid "Slide-time slower"
+msgid "Backup ConfFS-Dir"
 msgstr ""
 
-#: ..\plugin.py:1903
-msgid "reduced zoom range"
+msgid "Backup Settings..."
 msgstr ""
 
-#: ..\plugin.py:1904
-msgid "increased zoom range"
+msgid "Backup failed"
 msgstr ""
 
-#: ..\plugin.py:1905
-msgid "Rotate 90->"
+msgid "Bookmark exists, overwrite?"
 msgstr ""
 
-#: ..\plugin.py:1906
-msgid "Rotate <-90"
+msgid "Bookmark-Name:"
 msgstr ""
 
-#: ..\plugin.py:1907
+msgid "CH+ button action"
+msgstr ""
+
+msgid "Cache Thumbnails"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Cancel and close"
+msgstr ""
+
+msgid "Cancel loading after (sec.)"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Close PictureCenterFS"
+msgstr ""
+
+msgid "Copy selected/displayed file"
+msgstr ""
+
+msgid "Decrease zoom range"
+msgstr ""
+
+msgid "Default dir"
+msgstr ""
+
+msgid "Default for full screen and diashow"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Delete picture list file"
+msgstr ""
+
+msgid "Delete saved list"
+msgstr ""
+
+msgid "Delete selected/displayed file"
+msgstr ""
+
+msgid "Diashow"
+msgstr ""
+
+#, python-format
+msgid "Directory %s nonexistent."
+msgstr ""
+
+msgid "Do not show if in the name (separate with comma):"
+msgstr ""
+
+msgid "Do you really want to delete this file?"
+msgstr ""
+
+msgid "Do you really want to overwrite this file?"
+msgstr ""
+
+msgid "Down"
+msgstr ""
+
+msgid "Edit / Delete Bookmark"
+msgstr ""
+
+msgid "Edit Bookmark"
+msgstr ""
+
+msgid "Edit file-save-name:"
+msgstr ""
+
+msgid "Empty temporary marked list"
+msgstr ""
+
+msgid "Endless"
+msgstr ""
+
+msgid "Enter Bookmark-Name:"
+msgstr ""
+
+msgid "Enter File-Name:"
+msgstr ""
+
+msgid "Exclude if in name:"
+msgstr ""
+
+msgid "File"
+msgstr ""
+
+#, python-format
+msgid "File %s nonexistent."
+msgstr ""
+
+msgid "File successfully copied to"
+msgstr ""
+
+msgid "FileMenu"
+msgstr ""
+
+msgid "Filelist or Filemenu"
+msgstr ""
+
+msgid ""
+"Files and directories with one of these terms in the name are not shown\n"
+"separate several terms with comma (OK to edit)"
+msgstr ""
+
+msgid "First Page"
+msgstr ""
+
 msgid "Flip image horizontally"
 msgstr ""
 
-#: ..\plugin.py:1908
 msgid "Flip image vertically"
 msgstr ""
 
-#: ..\plugin.py:1909
-msgid "Image manipulation undo"
+msgid "Folder- and Filelist"
 msgstr ""
 
-#: ..\plugin.py:1910
-msgid "Start Zoom"
+msgid "Hide symbols after (sec.)"
 msgstr ""
 
-#: ..\plugin.py:1911
-msgid "Zoom"
+msgid ""
+"If a connected drive is not ready, please connect it or turn it on.\n"
+"\n"
+"When the device is ready, please select 'Refresh mounts' in the menu."
 msgstr ""
 
-#: ..\plugin.py:2107
-msgid "please wait, loading picture..."
+msgid "Ignore video:"
 msgstr ""
 
-#: ..\plugin.py:2142
-msgid "PIL is not installed"
+msgid "Image distance to the edge"
 msgstr ""
 
-#: ..\plugin.py:2412
-msgid "auto rotated"
+msgid "Increase zoom range"
 msgstr ""
 
-#: ..\plugin.py:2415
-msgid "changed"
+msgid "Info"
 msgstr ""
 
-#: ..\plugin.py:2800
+msgid "Info Color"
+msgstr ""
+
+msgid "Infoline"
+msgstr ""
+
+msgid "Infoline Backgroundcolor"
+msgstr ""
+
+msgid "Infoline distance left, top"
+msgstr ""
+
+msgid "Last Page"
+msgstr ""
+
+msgid "Make Bookmark"
+msgstr ""
+
+msgid "Make Bookmark of selected dir"
+msgstr ""
+
+msgid "Marked pictures"
+msgstr ""
+
+msgid "Maximum quality"
+msgstr ""
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu & Extensionsmenu"
+msgstr ""
+
+msgid "Menu & Mainmenu"
+msgstr ""
+
+msgid "Menu, Mainmenu & Extensionsmenu"
+msgstr ""
+
+msgid "Move selected/displayed file"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Name already exists or not allowed"
+msgstr ""
+
+msgid "Name reverse"
+msgstr ""
+
+msgid "Name: "
+msgstr ""
+
+msgid "New Bookmark"
+msgstr ""
+
+msgid "Next Page"
+msgstr ""
+
+msgid "Next Picture or zoom range right"
+msgstr ""
+
+msgid "No Exif data available"
+msgstr ""
+
+msgid "No Name!"
+msgstr ""
+
+msgid "No pictures in this directory"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Number of pages to jump"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Open selected picture"
+msgstr ""
+
+msgid "Options for edited image"
+msgstr ""
+
+msgid "Options for picture lists"
+msgstr ""
+
+msgid "Options for selected picture"
+msgstr ""
+
+msgid "Options for selected/displayed file"
+msgstr ""
+
+msgid "Order"
+msgstr ""
+
+msgid "Overwrite existing Backup?"
+msgstr ""
+
+msgid "Overwrite existing Files?"
+msgstr ""
+
+msgid "Parent Directory"
+msgstr ""
+
+msgid "Path failed"
+msgstr ""
+
+msgid "Path for pictures"
+msgstr ""
+
+msgid "Path: "
+msgstr ""
+
+msgid "Pause / Resume Slideshow"
+msgstr ""
+
+msgid "Picture Sorting:"
+msgstr ""
+
+msgid "Picture-Path:"
+msgstr ""
+
+msgid "Picture-list functions"
+msgstr ""
+
+msgid "PictureCenterFS"
+msgstr ""
+
+msgid "Play Slideshow"
+msgstr ""
+
+msgid "Please select dir..."
+msgstr ""
+
+msgid "Please select target path..."
+msgstr ""
+
+msgid "Please select the Bookmark path..."
+msgstr ""
+
+msgid "Please select the backup path..."
+msgstr ""
+
+msgid "Please select the default dir..."
+msgstr ""
+
+msgid "Please select the restore path..."
+msgstr ""
+
+msgid "Press OK"
+msgstr ""
+
+msgid "Prev. Picture or zoom range left"
+msgstr ""
+
+msgid "Previous page"
+msgstr ""
+
+msgid "Random"
+msgstr ""
+
+msgid "Read subdirectories"
+msgstr ""
+
+msgid "Really close without saving settings?"
+msgstr ""
+
+msgid "Really delete the bookmark?"
+msgstr ""
+
+msgid "Refresh mounts"
+msgstr ""
+
+msgid "Restore ConfFS-Dir"
+msgstr ""
+
+msgid "Restore Settings..."
+msgstr ""
+
+msgid "Rotate 90->"
+msgstr ""
+
+msgid "Rotate <-90"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Save temporary marked list"
+msgstr ""
+
+msgid "Scaling Mode"
+msgstr ""
+
+msgid "Screensaver"
+msgstr ""
+
+msgid "Select Options area"
+msgstr ""
+
+msgid "Select with left / right"
+msgstr ""
+
+msgid "Selected file:"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Show"
+msgstr ""
+
+msgid "Show Exif-Data"
+msgstr ""
+
+msgid "Show Infoline"
+msgstr ""
+
+msgid "Show Menu"
+msgstr ""
+
+msgid "Show Picture Name in Display:"
+msgstr ""
+
+msgid "Show Pictures"
+msgstr ""
+
+msgid "Show from subdirs"
+msgstr ""
+
+msgid "Show in mainmenu"
+msgstr ""
+
+msgid "Show options for:"
+msgstr ""
+
+msgid "Show symbol for play and random"
+msgstr ""
+
+msgid "Show/Hide Text"
+msgstr ""
+
+msgid "Size for Info"
+msgstr ""
+
+msgid "Sizes and positions"
+msgstr ""
+
 msgid "Slide Time has been changed to"
 msgstr ""
 
-#: ..\plugin.py:2800
+msgid "Slide effect"
+msgstr ""
+
+msgid "Slide-time faster"
+msgstr ""
+
+msgid "Slide-time slower"
+msgstr ""
+
+msgid "Slideshow"
+msgstr ""
+
+msgid "Slideshow Interval (sec.)"
+msgstr ""
+
+msgid "Sort"
+msgstr ""
+
+msgid "Start Zoom"
+msgstr ""
+
+msgid "Start size of the zoom"
+msgstr ""
+
+msgid "Stop"
+msgstr ""
+
+msgid "Stop Slideshow"
+msgstr ""
+
+msgid "Text color"
+msgstr ""
+
+msgid "Text size"
+msgstr ""
+
+msgid "The file already exists in this path"
+msgstr ""
+
+msgid "The file already exists in this path, overwrite?"
+msgstr ""
+
+msgid "Thumb size"
+msgstr ""
+
+msgid "Thumbnail delay (ms)"
+msgstr ""
+
+msgid "Thumbnail in filelist"
+msgstr ""
+
+msgid "Thumbnails"
+msgstr ""
+
+msgid "Thumbs"
+msgstr ""
+
+msgid "Turn off GUI transparency"
+msgstr ""
+
+msgid "Undo image changes"
+msgstr ""
+
+msgid "Up"
+msgstr ""
+
+msgid "View your pictures comfortably and more"
+msgstr ""
+
+msgid "What to do at the end (not random)"
+msgstr ""
+
+msgid "What to do at the end (random play)"
+msgstr ""
+
+msgid "Your pictures as screensaver"
+msgstr ""
+
+msgid "Zoom"
+msgstr ""
+
+msgid "Zoom not available in videos"
+msgstr ""
+
+msgid "Zoom range Down"
+msgstr ""
+
+msgid "Zoom range Up"
+msgstr ""
+
+msgid "aquamarine"
+msgstr ""
+
+msgid "auto rotated"
+msgstr ""
+
+msgid "back to Bookmarks"
+msgstr ""
+
+msgid "better"
+msgstr ""
+
+msgid "big"
+msgstr ""
+
+msgid "black"
+msgstr ""
+
+msgid "blue"
+msgstr ""
+
+msgid "blueviolet"
+msgstr ""
+
+msgid "brown"
+msgstr ""
+
+msgid "cadetblue"
+msgstr ""
+
+msgid "changed"
+msgstr ""
+
+msgid "color or transparent"
+msgstr ""
+
+msgid "cornflowerblue"
+msgstr ""
+
+msgid "cyan"
+msgstr ""
+
+msgid "darkblue"
+msgstr ""
+
+msgid "darkgreen"
+msgstr ""
+
+msgid "darkorange"
+msgstr ""
+
+msgid "darkorchid"
+msgstr ""
+
+msgid "darkred"
+msgstr ""
+
+msgid "deeppink"
+msgstr ""
+
+msgid "default action for 'OK'"
+msgstr ""
+
+msgid "edit if possible"
+msgstr ""
+
+msgid "edit selected"
+msgstr ""
+
+msgid "fast"
+msgstr ""
+
+msgid "faster"
+msgstr ""
+
+msgid "file is deleted"
+msgstr ""
+
+msgid "file successfully moved"
+msgstr ""
+
+msgid "file successfully saved"
+msgstr ""
+
+msgid "file-actions"
+msgstr ""
+
+msgid "from Plugin-Skin"
+msgstr ""
+
+msgid "from System-Skin"
+msgstr ""
+
+msgid "from settings"
+msgstr ""
+
+msgid "from skin"
+msgstr ""
+
+msgid "gold"
+msgstr ""
+
+msgid "gray"
+msgstr ""
+
+msgid "green"
+msgstr ""
+
+msgid "greenyellow"
+msgstr ""
+
+msgid "indianred"
+msgstr ""
+
+msgid "indigo"
+msgstr ""
+
+msgid "lawngreen"
+msgstr ""
+
+msgid "left"
+msgstr ""
+
+msgid "lightblue"
+msgstr ""
+
+msgid "lightgreen"
+msgstr ""
+
+msgid "lime"
+msgstr ""
+
+msgid "magenta"
+msgstr ""
+
+msgid "main"
+msgstr ""
+
+msgid "moccasin"
+msgstr ""
+
+msgid "no valid directory"
+msgstr ""
+
+msgid "normal"
+msgstr ""
+
+msgid "not activated"
+msgstr ""
+
+msgid "olive"
+msgstr ""
+
+msgid "or change the entry"
+msgstr ""
+
+msgid "orange"
+msgstr ""
+
+msgid "orangered"
+msgstr ""
+
+msgid "other sort"
+msgstr ""
+
+msgid "pictures in"
+msgstr ""
+
+msgid "please wait, loading picture..."
+msgstr ""
+
+msgid "quality"
+msgstr ""
+
+msgid "really delete?"
+msgstr ""
+
+msgid "record date ascending"
+msgstr ""
+
+msgid "record date descending"
+msgstr ""
+
+msgid "red"
+msgstr ""
+
+msgid "restore failed"
+msgstr ""
+
+msgid "right"
+msgstr ""
+
+msgid "rosybrown"
+msgstr ""
+
+msgid "sandybrown"
+msgstr ""
+
+msgid "save changes in the original image"
+msgstr ""
+
+msgid "scroll with right / left"
+msgstr ""
+
 msgid "seconds"
 msgstr ""
 
-#: ..\plugin.py:3373
-msgid "see your picture comfortable and more"
+msgid "select DIR"
 msgstr ""
 
-#: ..\plugin.py:3378
-msgid "yor picture as screensaver"
+msgid "silver"
 msgstr ""
 
-#: ..\plugin.py:3382 ..\plugin.py:3384
-msgid "see yor picture comfortable and more"
+msgid "simple"
+msgstr ""
+
+msgid "slategray"
+msgstr ""
+
+msgid "sorted by"
+msgstr ""
+
+msgid "speed"
+msgstr ""
+
+msgid "toggle Slideshow random/sorted"
+msgstr ""
+
+msgid "tomato"
+msgstr ""
+
+msgid "transparent"
+msgstr ""
+
+msgid "violet"
+msgstr ""
+
+msgid "white"
+msgstr ""
+
+msgid "yellow"
 msgstr ""
